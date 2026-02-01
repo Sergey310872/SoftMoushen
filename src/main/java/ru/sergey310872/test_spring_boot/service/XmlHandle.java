@@ -1,4 +1,4 @@
-package ru.sergey310872.test_spring_boot;
+package ru.sergey310872.test_spring_boot.service;
 
 import groovy.xml.XmlSlurper;
 import groovy.xml.slurpersupport.GPathResult;
@@ -8,9 +8,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 
-import java.io.FileReader;
 import java.math.BigDecimal;
-import java.net.URL;
 import java.util.*;
 
 @Service

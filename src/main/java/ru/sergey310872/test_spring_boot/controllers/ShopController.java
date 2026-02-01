@@ -1,7 +1,7 @@
 package ru.sergey310872.test_spring_boot.controllers;
 
 import org.springframework.web.bind.annotation.*;
-import ru.sergey310872.test_spring_boot.XmlHandle;
+import ru.sergey310872.test_spring_boot.service.XmlHandle;
 import ru.sergey310872.test_spring_boot.service.CreatorFromXML;
 
 import java.util.ArrayList;

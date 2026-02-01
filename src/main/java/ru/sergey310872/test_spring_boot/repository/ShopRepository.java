@@ -15,7 +15,7 @@ public class ShopRepository {
     public ShopRepository(DataSource dataSource) {
         this.dataSource = dataSource;
     }
-    
+
     public String updateQuery(String query) {
         try (Connection connection = dataSource.getConnection();
              Statement statement = connection.createStatement()) {

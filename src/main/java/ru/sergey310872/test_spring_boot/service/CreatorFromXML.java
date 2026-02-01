@@ -3,7 +3,6 @@ package ru.sergey310872.test_spring_boot.service;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
-import ru.sergey310872.test_spring_boot.XmlHandle;
 import ru.sergey310872.test_spring_boot.repository.ShopRepository;
 
 import java.util.*;
