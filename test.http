@@ -1,0 +1,30 @@
+###
+#/**
+#* Возвращает названия таблиц из XML (currency, categories, offers)
+#* @return ArrayList
+#*/
+GET http://localhost:8080/shop/tables
+
+###
+#/**
+#* Создает sql для создания таблиц динамически из XML
+#* @param String tableName
+#* @return String
+#*/
+POST http://localhost:8080/shop/tables?tableName=offer
+
+###
+#/**
+#* обновляет данные в таблицах бд
+#* на основе Id
+#* если поменялась структура выдает exception
+#**/
+PUT http://localhost:8080/shop/tables
+
+###
+#/**
+#* обновляет данные в таблицах бд
+#* если поменялась структура выдает exception
+#* @param String tableName
+#**/
+PATCH http://localhost:8080/shop/tables?tableName=offer
