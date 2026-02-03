@@ -2,6 +2,7 @@ package ru.sergey310872.test_spring_boot.service;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import ru.sergey310872.test_spring_boot.repository.ShopRepository;
 
@@ -9,15 +10,19 @@ import java.util.*;
 
 @Service
 public class CreatorFromXML {
+    private final PropertyVar propertyVar;
     private static final Logger log = LoggerFactory.getLogger(CreatorFromXML.class);
     private final ShopRepository shopRepository;
     private final XmlHandle xmlHandle;
 
-    public CreatorFromXML(ShopRepository shopRepository, XmlHandle xmlHandle) {
+    public CreatorFromXML(PropertyVar propertyVar, ShopRepository shopRepository, XmlHandle xmlHandle) {
+        this.propertyVar = propertyVar;
         this.shopRepository = shopRepository;
         this.xmlHandle = xmlHandle;
 
-        saveAllDataToDB();
+        if (propertyVar.isBootApp()) {
+            saveAllDataToDB();
+        }
     }
 
     public String createTable(String tableName) {
